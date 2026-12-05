@@ -1,15 +1,15 @@
 {
   "version": "1.4.0",
-  "web": 8,
-  "date": "2026-12-05T11:26:30.893983+00:00",
-  "notes": "تصحيح رسالة حماية التخزين في تطبيق الهاتف وبرنامج وندوز",
+  "web": 9,
+  "date": "2026-12-05T11:37:53.252197+00:00",
+  "notes": "إعادة تصميم مهنية: أيقونات Lucide الخطية بدل الإيموجي، ونظام ألوان محايد، وقائمة جانبية فاتحة، ورأس صفحة بدل البطاقة المتدرجة",
   "desktop": {
     "version": "1.4.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.8/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.9/Fawateer-Setup.exe"
   },
   "android": {
     "versionCode": 140,
     "versionName": "1.4.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.8/Fawateer.apk"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.9/Fawateer.apk"
   }
 }
