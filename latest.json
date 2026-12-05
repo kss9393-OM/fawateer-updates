@@ -1,15 +1,15 @@
 {
   "version": "1.5.1",
-  "web": 12,
-  "date": "2026-12-05T12:16:42.507662+00:00",
-  "notes": "إصلاح تحديث برنامج وندوز: تشغيل المثبّت عبر ShellExecute لتظهر نافذة صلاحية المسؤول",
+  "web": 13,
+  "date": "2026-12-05T12:36:05.771440+00:00",
+  "notes": "الإيجارات والمداخيل: عقود المستأجرين، جدول الاستحقاق، الدفعات والمتأخرات، الإيصالات والتذكير",
   "desktop": {
     "version": "1.5.1",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.12/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.13/Fawateer-Setup.exe"
   },
   "android": {
     "versionCode": 150,
     "versionName": "1.5.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.12/Fawateer.apk"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.13/Fawateer.apk"
   }
 }
