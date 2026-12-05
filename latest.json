@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "web": 10,
-  "date": "2026-12-05T11:40:53.075254+00:00",
-  "notes": "مسافة أيقونة التثبيت",
+  "version": "1.5.0",
+  "web": 11,
+  "date": "2026-12-05T12:08:20.783983+00:00",
+  "notes": "الإصدار 1.5: بنود المواد وأسعارها، المصروفات المتكررة، النسخ الاحتياطي التلقائي، اتصال وواتساب، الوضع الداكن",
   "desktop": {
-    "version": "1.4.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.10/Fawateer-Setup.exe"
+    "version": "1.5.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.11/Fawateer-Setup.exe"
   },
   "android": {
-    "versionCode": 140,
-    "versionName": "1.4.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.10/Fawateer.apk"
+    "versionCode": 150,
+    "versionName": "1.5.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.11/Fawateer.apk"
   }
 }
