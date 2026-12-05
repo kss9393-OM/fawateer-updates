@@ -1,0 +1,15 @@
+{
+  "version": "1.4.0",
+  "web": 5,
+  "date": "2026-12-05T10:13:45.063166+00:00",
+  "notes": "إظهار رقم البناء في شاشة المزيد (تحديث تجريبي)",
+  "desktop": {
+    "version": "1.4.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.5/Fawateer-Setup.exe"
+  },
+  "android": {
+    "versionCode": 140,
+    "versionName": "1.4.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.5/Fawateer.apk"
+  }
+}
