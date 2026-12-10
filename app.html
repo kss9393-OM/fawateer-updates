@@ -14870,7 +14870,7 @@ async function mobileShare(blob,name){const Fs=CAP('Filesystem'),Sh=CAP('Share')
 async function mobileSaveDocs(blob,name){const Fs=CAP('Filesystem');await Fs.writeFile({path:'Fawateer/'+name,data:await blobToB64(blob),directory:'DOCUMENTS',recursive:true});toast('حُفظ في المستندات/Fawateer')}
 
 /* ================= التحديثات داخل التطبيق ================= */
-const APP_BUILD=Number('16')||0;
+const APP_BUILD=Number('17')||0;
 const UPD_FEED_DEFAULT='https://raw.githubusercontent.com/kss9393-OM/fawateer-updates/main/';const UPD_FEED_=()=>S.settings.updFeed||UPD_FEED_DEFAULT;
 let UPD=null;
 function cmpVer(a,b){const x=String(a||'0').split('.').map(Number),y=String(b||'0').split('.').map(Number);for(let i=0;i<3;i++){if((x[i]||0)!==(y[i]||0))return(x[i]||0)-(y[i]||0)}return 0}
