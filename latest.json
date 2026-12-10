@@ -1,15 +1,15 @@
 {
-  "version": "1.5.1",
-  "web": 19,
-  "date": "2026-12-10T12:07:17.621245+00:00",
-  "notes": "مزامنة آمنة للدفعات بين الأجهزة، والاختبارات في المستودع تمنع النشر عند الفشل",
+  "version": "1.6.0",
+  "web": 20,
+  "date": "2026-12-10T12:35:30.251127+00:00",
+  "notes": "أيقونة فواتيري الجديدة في كل مكان، وتقارير الأعطال، وصفحة «فحص الجهاز»",
   "desktop": {
-    "version": "1.5.1",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.19/Fawateer-Setup.exe"
+    "version": "1.6.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.20/Fawateer-Setup.exe"
   },
   "android": {
-    "versionCode": 170,
-    "versionName": "1.7.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.19/Fawateer.apk"
+    "versionCode": 180,
+    "versionName": "1.8.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.20/Fawateer.apk"
   }
 }
