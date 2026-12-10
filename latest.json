@@ -1,15 +1,15 @@
 {
   "version": "1.5.1",
-  "web": 14,
-  "date": "2026-12-10T10:37:07.623113+00:00",
-  "notes": "الفواتير الشهرية: متابعة شهرية لما دُفع وما لم يُدفع",
+  "web": 15,
+  "date": "2026-12-10T11:08:48.596896+00:00",
+  "notes": "تطبيق الهاتف: واجهة ترحيبية والدخول بالبصمة أو الوجه (1.6.0)",
   "desktop": {
     "version": "1.5.1",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.14/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.15/Fawateer-Setup.exe"
   },
   "android": {
-    "versionCode": 150,
-    "versionName": "1.5.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.14/Fawateer.apk"
+    "versionCode": 160,
+    "versionName": "1.6.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.15/Fawateer.apk"
   }
 }
