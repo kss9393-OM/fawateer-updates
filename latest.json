@@ -1,15 +1,15 @@
 {
   "version": "1.5.1",
-  "web": 17,
-  "date": "2026-12-10T11:21:53.695367+00:00",
-  "notes": "keepalive: تشغيل فوري عند تعديل الملف للتحقق",
+  "web": 18,
+  "date": "2026-12-10T11:43:15.467988+00:00",
+  "notes": "الإصدار 1.7: الشيكات المؤجلة، عقود المقاولين والضمان، التنبيهات الذكية، صافي الثروة، توقّع السيولة و«ماذا لو»، إشعارات الهاتف، والإدخال بالصوت",
   "desktop": {
     "version": "1.5.1",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.17/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.18/Fawateer-Setup.exe"
   },
   "android": {
-    "versionCode": 160,
-    "versionName": "1.6.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.17/Fawateer.apk"
+    "versionCode": 170,
+    "versionName": "1.7.0",
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.18/Fawateer.apk"
   }
 }
