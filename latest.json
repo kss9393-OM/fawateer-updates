@@ -1,15 +1,15 @@
 {
   "version": "1.6.0",
-  "web": 27,
-  "date": "2026-12-12T10:59:35.091312+00:00",
-  "notes": "2.2.1: «مشاهدة» تعني مشاهدة فقط: إخفاء أزرار الدفع والإضافة، رفض صريح، واسترجاع نسخة السحابة عند الرفض",
+  "web": 28,
+  "date": "2026-12-12T11:29:15.937859+00:00",
+  "notes": "2.2.2: البحث عن التحديثات كل 3 ساعات وعند العودة إلى التطبيق بدل مرة يومياً",
   "desktop": {
     "version": "1.6.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.27/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.28/Fawateer-Setup.exe"
   },
   "android": {
     "versionCode": 180,
     "versionName": "1.8.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.27/Fawateer.apk"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.28/Fawateer.apk"
   }
 }
