@@ -1,15 +1,15 @@
 {
   "version": "1.6.0",
-  "web": 30,
-  "date": "2026-12-27T11:26:04.189372+00:00",
-  "notes": "2.4: قالب «متابعة ومصروف البيت» (مصروف البيت يتبع صلاحية العُهدة)، تعديل وحذف مصروفات البيت، وألوان التطبيق",
+  "web": 31,
+  "date": "2026-12-27T12:12:52.331114+00:00",
+  "notes": "2.4.1: إعادة تنزيل البيانات عند تغيّر الصلاحيات (المشاريع لا تظهر بعد التغيير) وإخفاء كل أزرار الإضافة والتعديل والحذف في المشاهدة",
   "desktop": {
     "version": "1.6.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.30/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.31/Fawateer-Setup.exe"
   },
   "android": {
     "versionCode": 180,
     "versionName": "1.8.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.30/Fawateer.apk"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.31/Fawateer.apk"
   }
 }
