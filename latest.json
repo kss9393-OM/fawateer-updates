@@ -1,15 +1,15 @@
 {
   "version": "1.6.0",
-  "web": 33,
-  "date": "2026-12-27T12:50:34.631324+00:00",
-  "notes": "2.6: مهام الشراء داخل العُهدة، وقائمة صاحب العُهدة (لوحته والمزامنة والتحديثات والإعدادات فقط)",
+  "web": 34,
+  "date": "2026-12-28T10:24:52.245912+00:00",
+  "notes": "2.7: اللغة الإنجليزية لتطبيقي وندوز وأندرويد (طبقة ترجمة لكل الواجهة، اتجاه من اليسار لليمين، والتبديل من الإعدادات أو شاشة الدخول)",
   "desktop": {
     "version": "1.6.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.33/Fawateer-Setup.exe"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.34/Fawateer-Setup.exe"
   },
   "android": {
     "versionCode": 180,
     "versionName": "1.8.0",
-    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.33/Fawateer.apk"
+    "url": "https://github.com/kss9393-OM/fawateer-updates/releases/download/v1.4.34/Fawateer.apk"
   }
 }
